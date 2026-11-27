@@ -7,6 +7,8 @@ This README is the documentation required by the assignment rubric. It follows t
 
 > **Start here.** The official deliverable is **[`notebooks/hotel_cancellation_prediction.ipynb`](notebooks/hotel_cancellation_prediction.ipynb)**. It contains the whole project in one notebook, Sections 0 to 18, with the recorded outputs.
 
+[Logan Jiang's personal contribution](reports/personal_contribution.md) describes the model comparison, validation and error analysis work in Sections 12–14, with a link to the original contribution commit.
+
 ## Results at a glance
 
 | Task | What it does | Final result (reserved test period, May–Aug 2017) |
@@ -33,6 +35,7 @@ Team: Boccanfuso, Alessandro · Dupuy, Eglantine · Guo, Dario · Jiang, Logan �
 data/raw/hotel_bookings.csv       original Kaggle file, never edited
 data/README.md                    data rules
 notebooks/hotel_cancellation_prediction.ipynb   the official, complete notebook (Sections 0–18)
+reports/personal_contribution.md  Logan Jiang's contribution, evidence and project handoff
 reports/figures/                  charts saved by the exploration code, reused in the slides
 docs/data_dictionary.md           every attribute: type, noise, distribution, usefulness
 docs/attribute_profile_computed.csv   computed attribute profile
