@@ -5,7 +5,7 @@ Dataset: Kaggle [*Hotel booking demand*](https://www.kaggle.com/datasets/jessemo
 
 This README is the documentation required by the assignment rubric. It follows the five checklist sections (Géron, *Hands-On Machine Learning*, Appendix B), says who owns each section, and points to the code.
 
-> **Start here.** The official deliverable is **[`notebooks/FinalDeliverable_Hotel_Cancellation_Forecasting.ipynb`](notebooks/FinalDeliverable_Hotel_Cancellation_Forecasting.ipynb)**. It contains the whole project in one notebook, Sections 0 to 18, with the recorded outputs. The other notebooks in `notebooks/` are the team's working files, kept for history. You do not need them to follow or rerun the project.
+> **Start here.** The official deliverable is **[`notebooks/hotel_cancellation_prediction.ipynb`](notebooks/hotel_cancellation_prediction.ipynb)**. It contains the whole project in one notebook, Sections 0 to 18, with the recorded outputs.
 
 ## Results at a glance
 
@@ -19,26 +19,20 @@ This README is the documentation required by the assignment rubric. It follows t
 
 Team: Boccanfuso, Alessandro · Dupuy, Eglantine · Guo, Dario · Jiang, Logan · Laferrière-Mailfait, Antonin · Nadeem, Asad · Wang, Yao (Winston)
 
-| Checklist section | Owner | Status | In the final notebook | Working notebook |
-|---|---|---|---|---|
-| 1. Frame the Problem and Look at the Big Picture | Eglantine Dupuy | done | Section 0 | `notebooks/00_framing_problem.ipynb` |
-| 2. Explore the Data | Alessandro Boccanfuso | done | Sections 1–10 | `notebooks/01_explore_data.ipynb` |
-| 3. Prepare the Data | Asad Nadeem, Yao (Winston) Wang | done | Section 11 | `notebooks/02_data_feature_engneering.ipynb`, `notebooks/03_feature_engineering_and_model_shortlist.ipynb` |
-| 4. Measure and Compare Performance | Logan Jiang, Dario Guo | done | Sections 12–14 | `notebooks/04_Measure_and_Compare_Performance.ipynb` |
-| 5. Fine-Tune the System (and Task 1 forecast) | Antonin Laferrière-Mailfait | done | Sections 15–18 | `notebooks/05_Fine_Tune_and_Forecast_Antonin.ipynb` |
-
-Notes on the working notebooks:
-- Notebooks 02, 03 and 04 each start with a full copy of the exploration notebook (01), which is why they are 1 to 3.6 MB. The final notebook contains each step only once.
-- Notebook 03 also contains the quick model shortlist (Section 12), which used seed 42. The final notebook uses the project seed, 67 (see Section 4 below).
-- Notebook 05 was run in Google Colab and repeats the preparation code so it can run on its own. In the final notebook it reuses Sections 11 and 13 instead.
+| Checklist section | Owner | Status | In the final notebook |
+|---|---|---|--- |
+| 1. Frame the Problem and Look at the Big Picture | Eglantine Dupuy | done | Section 0 |
+| 2. Explore the Data | Alessandro Boccanfuso | done | Sections 1–10 |
+| 3. Prepare the Data | Asad Nadeem, Yao (Winston) Wang | done | Section 11 |
+| 4. Measure and Compare Performance | Logan Jiang, Dario Guo | done | Sections 12–14 |
+| 5. Fine-Tune the System (and Task 1 forecast) | Antonin Laferrière-Mailfait | done | Sections 15–18 |
 
 ## Repository layout
 
 ```
 data/raw/hotel_bookings.csv       original Kaggle file, never edited
 data/README.md                    data rules
-notebooks/FinalDeliverable_Hotel_Cancellation_Forecasting.ipynb   the official, complete notebook (Sections 0–18)
-notebooks/00_ ... 05_*.ipynb      working notebooks, one per checklist section (history)
+notebooks/hotel_cancellation_prediction.ipynb   the official, complete notebook (Sections 0–18)
 reports/figures/                  charts saved by the exploration code, reused in the slides
 docs/data_dictionary.md           every attribute: type, noise, distribution, usefulness
 docs/attribute_profile_computed.csv   computed attribute profile
@@ -47,7 +41,7 @@ requirements.txt                  Python packages
 
 When rerun, Sections 15–17 also create `reports/fine_tuning/` for search checkpoints and fitted models. These `.joblib` files are git-ignored.
 
-### Team rules (to avoid merge pain)
+### Original team workflow
 
 - **One notebook per person.** Only edit your own notebook. If you spot a problem in someone else's, leave them a comment instead of changing it.
 - **Keep `main` working.** `main` is the official version of the project. It should always run from top to bottom without errors.
@@ -334,7 +328,7 @@ All selected model settings, ensemble weights, the decision threshold, horizon p
 ```bash
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-jupyter notebook notebooks/FinalDeliverable_Hotel_Cancellation_Forecasting.ipynb
+jupyter notebook notebooks/hotel_cancellation_prediction.ipynb
 ```
 
 Run the notebook top to bottom. It reads `data/raw/hotel_bookings.csv`.

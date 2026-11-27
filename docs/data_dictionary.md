@@ -1,6 +1,6 @@
 # Data dictionary: hotel_bookings.csv
 
-Source: Kaggle, *Hotel booking demand* (Antonio, Almeida and Nunes), 119,390 bookings from a city hotel and a resort hotel in Portugal, arrivals Jul 2015 to Aug 2017. Judgements below come from `notebooks/01_explore_data.ipynb` (finding numbers F1-F14 are defined there).
+Source: Kaggle, *Hotel booking demand* (Antonio, Almeida and Nunes), 119,390 bookings from a city hotel and a resort hotel in Portugal, arrivals Jul 2015 to Aug 2017. Judgements below come from [the final notebook, Sections 1–10](../notebooks/hotel_cancellation_prediction.ipynb) (finding numbers F1-F14 are defined there).
 
 | Attribute | Type | Noise / data quality | Distribution | Usefulness for predicting cancellation |
 |---|---|---|---|---|
