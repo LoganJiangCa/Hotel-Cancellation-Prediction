@@ -47,6 +47,6 @@ The four-model shortlist provided the input for Antonin Laferrière-Mailfait's s
 
 ## Code and contribution history
 
-- The complete analysis is available in the final notebook, with my contribution concentrated in Sections 12–14. [Open the notebook](../notebooks/hotel_cancellation_prediction.ipynb).
+- The complete analysis is available in the final notebook, with my contribution concentrated in Sections 12–14. [Open the notebook](notebooks/hotel_cancellation_prediction.ipynb).
 - My original submission contains the model comparison and final shortlist. [View commit 8a8f517](https://github.com/AlessandroBoccanfuso/insy674-hotel-cancellation/commit/8a8f517a0b445c4d8da30edf7e00bde5cb524791).
-- The project README records shared responsibilities and the full team results. [Read the project overview](../README.md).
+- The project README records shared responsibilities and the full team results. [Read the project overview](README.md).
